@@ -1,1 +1,32 @@
-Generic single-database configuration.
+One-to-Many SQLAlchemy Project
+
+This project demonstrates how to build and interact with one-to-many relationships using SQLAlchemy and Alembic. In this example, a Game can have many Reviews, and each Review belongs to one specific Game.
+
+📌 Features
+
+SQLAlchemy ORM models (Game & Review)
+
+One-to-many relationship implementation
+
+Alembic migrations for database schema management
+
+SQLite database (one_to_many.db)
+
+Seed script for generating sample data using Faker
+
+Debug environment for exploring models interactively
+
+📂 Project Structure
+one_to_many/
+├── models.py
+├── seed.py
+├── debug.py
+├── alembic.ini
+├── migrations/
+│ ├── env.py
+│ ├── script.py.mako
+│ └── versions/
+│ ├── game_model.py
+│ └── review_model.py
+├── venv/
+└── one_to_many.db
